@@ -709,7 +709,7 @@ if __name__ == "__main__":
     # uncomment and edit to pin specific models.
     template_bot = FallTemplateBot2026(
         research_reports_per_question=1,
-        predictions_per_research_report=3,
+        predictions_per_research_report=2,
         use_research_summary_to_forecast=False,
         publish_reports_to_metaculus=publish_to_metaculus,
         folder_to_save_reports_to=None,
@@ -717,14 +717,14 @@ if __name__ == "__main__":
         extra_metadata_in_explanation=True,
         llms={
             "default": GeneralLlm(
-                model="openrouter/deepseek/deepseek-r1:free",
+                model="openrouter/nvidia/nemotron-3-ultra-550b-a55b:free",
                 temperature=0.3,
                 timeout=120,
                 allowed_tries=2,
             ),
-            "summarizer": "openrouter/meta-llama/llama-3.3-70b-instruct:free",
-            "researcher": "openrouter/meta-llama/llama-3.3-70b-instruct:free",
-            "parser": "openrouter/meta-llama/llama-3.3-70b-instruct:free",
+            "summarizer": "openrouter/google/gemma-4-31b-it:free",
+            "researcher": "openrouter/google/gemma-4-31b-it:free",
+            "parser": "openrouter/google/gemma-4-31b-it:free",
         },
     )
 

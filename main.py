@@ -722,8 +722,8 @@ if __name__ == "__main__":
                 timeout=120,
                 allowed_tries=2,
             ),
-            "summarizer": "openrouter/free",
-            "researcher": "openrouter/free",
+            "summarizer": "openrouter/nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+            "researcher": "openrouter/nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
             "parser": "openrouter/nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
         },
     )

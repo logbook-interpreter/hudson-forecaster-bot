@@ -717,7 +717,7 @@ if __name__ == "__main__":
         extra_metadata_in_explanation=True,
         llms={
             "default": GeneralLlm(
-                model="openrouter/nvidia/nemotron-3-ultra-550b-a55b:free",
+                model="openrouter/nvidia/nemotron-3.5-super-vl:free",
                 temperature=0.3,
                 timeout=120,
                 allowed_tries=2,
